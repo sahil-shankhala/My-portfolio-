@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Sports Complex Management",
+    "slug": "sports-complex-management",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#1e3a8a"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1e3a8a"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
+

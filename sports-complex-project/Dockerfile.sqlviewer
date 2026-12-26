@@ -1,0 +1,13 @@
+# ==============================================================================
+# Sports Complex Management System - SQL Web Database Viewer
+# ==============================================================================
+FROM python:3.11-alpine
+
+WORKDIR /app
+
+# Zero external pip packages needed - uses Python standard library
+COPY sql_web_viewer.py .
+
+EXPOSE 8080
+
+CMD ["python", "sql_web_viewer.py"]
