@@ -1,0 +1,568 @@
+[
+  {
+    "page": 1,
+    "text": " \n[Food Donation And Management System] \n \n \nLOKMANYA BBA BCA COLLEGE 318 \nSatellite, Ahmedabad -380015 \n \n \nGroup Members: 2  \n \n \n \nGuide   \nName of the student   \n \n \n \nUtsav Dave \n1)Makwana Dhruvi                                                 Assistant Professor,  \n2)Gajare Sujal                         \nLokmanya BBA BCA College-318 \n \n \n \n \n \n                         \n \nGujarat Technological University, Chandkeda, \nAhmedabad \n \nOctober/November -2026 \n \n \n",
+    "image_count": 2,
+    "images": [
+      21,
+      22
+    ]
+  },
+  {
+    "page": 2,
+    "text": "CERTIFICATE OF COMPLETION \n \nThis is to certify that Makwana Dhruvi, 243180601050, a student of \nLOKMANYA BBA BCA COLLEGE – 318, has successfully completed the \nMinor Project entitled “[Food Donation And Management System]” under the \nguidance of Asst. Professor Utsav Dave during the academic year 2026–27. \nThe project has been carried out as part of the Minor Project (BC05001081) \nprescribed for BCA Semester 5 under Gujarat Technological University. The \nproject involved problem identification, requirement analysis, system design and \narchitecture planning, technology implementation, prototype development, \ntesting and refinement, and final demonstration.  \nThe student has successfully developed and demonstrated a working \nprototype/application/model and submitted the required project documentation \nand source code repository in accordance with the prescribed academic \nrequirements.  \nWe hereby certify that the project work was completed under proper academic \nguidance and supervision and fulfilled the requirements of the Minor Project \ncourse for the academic year 2026–27. \nGuide \n \n(Signature with Date) \nName: Utsav Dave \nDesignation: Asst. Professor \nDepartment: Lokmanya BBA BCA College-318 \n \nPrincipal/Director  \n \n(Signature with Date) \nName: Dr.Shanti Verma \nDesignation: Director \n \nInstitution Seal/Stamp \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 3,
+    "text": " \nCERTIFICATE OF COMPLETION \n \nThis is to certify that Gajare Sujal, 243180601027, a student of LOKMANYA \nBBA BCA COLLEGE – 318, has successfully completed the Minor Project \nentitled “[Food Donation And Management System]” under the guidance of Asst. \nProfessor Utsav Dave during the academic year 2026–27. \nThe project has been carried out as part of the Minor Project (BC05001081) \nprescribed for BCA Semester 5 under Gujarat Technological University. The \nproject involved problem identification, requirement analysis, system design and \narchitecture planning, technology implementation, prototype development, \ntesting and refinement, and final demonstration.  \nThe student has successfully developed and demonstrated a working \nprototype/application/model and submitted the required project documentation \nand source code repository in accordance with the prescribed academic \nrequirements.  \nWe hereby certify that the project work was completed under proper academic \nguidance and supervision and fulfilled the requirements of the Minor Project \ncourse for the academic year 2026–27. \nGuide \n \n(Signature with Date) \nName: Utsav Dave \nDesignation: Asst. Professor \nDepartment: Lokmanya BBA BCA College-318 \n \nPrincipal/Director  \n(Signature with Date) \nName: Dr.Shanti Verma \nDesignation: Director \n \nInstitution Seal/Stamp \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 4,
+    "text": " \nDECLARATION \n \n \nI hereby declare that the Minor Project entitled “[Food Donation And \nManagement System]” submitted to LOKMANYA BBA BCA COLLEGE \n– 318 is an original work carried out by me under the guidance and supervision \nof Asst. Professor Utsav Dave. \nThis project has been undertaken as part of the academic requirements for \nBCA Semester 5 – Minor Project (BC05001081) during the academic year \n2026–27. The project work includes problem identification, requirement \nanalysis, system design, implementation, testing, and development of a \nworking prototype in accordance with the prescribed course requirements.  \nI further declare that all sources, references, tools, and materials used in \nthe development of this project have been duly acknowledged, and the \nwork presented is the result of my own effort and understanding. \nI take full responsibility for the originality, authenticity, and accuracy of the \nwork presented in this project. \n \n \n \n \nTitle of the Research: \n Food Donation And Management System \n \n \nGroup Member:02 \n \nName of the Student:  \n1)Makwana Dhruvi \n2)Gajare Sujal \n \nDate:22/10/2026 \n \nPlace: Ahmedabad \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 5,
+    "text": "ACKNOWLEDGMENT \nI would like to express my sincere gratitude to all those who have contributed \ndirectly or indirectly to the successful completion of my Minor Project entitled \n“[Food Donation And Management System]”. \nFirst and foremost, I am deeply grateful to Asst. Professor Utsav Dave, for his \nvaluable guidance, continuous support, encouragement, and constructive \nsuggestions throughout the project. His guidance has been instrumental in \nsuccessfully completing this work. \nI would also like to express my sincere thanks to the Director, Faculty \nMembers, and Staff of LOKMANYA BBA BCA COLLEGE – 318 for \nproviding the necessary facilities, resources, and a supportive academic \nenvironment to complete this project successfully. \nI am also thankful to my friends and classmates for their valuable suggestions, \ndiscussions, cooperation, and support during various stages of the project. \nI sincerely thank everyone who supported and encouraged me in making this \nproject successful. \n \n \n \n \n \n \nName: Makwana Dhruvi/Gajare Sujal \nDate: 22/10/2026 \n \n \n \n \n \n \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 6,
+    "text": "Table of Content \n \nCHAPTER 1 \n1. INTRODUCTION \n \n1 \n1.1    Introduction \n1 \n1.2    Description \n1 \n1.3    Purpose \nCHAPTER 2 \n2 \n2. SURVEY OF TECHNOLOGY \n2 \n2.1    Frontend \n2 \n2.2    Backend \n2 \n2.3    Database \nCHAPTER 3 \n2 \n3. REQUIREMENT AND ANALYSIS \n3 \n3.1    Requirement and Analysis \n3 \n• Problem definition \n3 \n• Non-functional Requirements \n3 \n• Software and Hardware Requirements \n4 to 5 \n3.2    Feasibility Study \n6 \n• Introduction \n6 \n• Technical feasibility \n6 \n• Economical feasibility \n7 \n• Operational feasibility \n7 \n• Schedule feasibility \n7 \n• Legal feasibility \n8 \n• Overall feasibility conclusion \n8   \n \n \n \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 7,
+    "text": "Table of Content \n3.3    Flow Chart Diagram \n9 \n3.4    DFD All Diagrams \n10  to  16 \n3.5    E-R Diagram \n17 \n3.6    State Chart Diagram \n18 \n3.7    Sequence Diagram \n19 \n3.8    Use Case Diagram \n20 \n3.9    Event Table \nCHAPTER 4 \n21 \n4. Data Dictionary \n22 \n4.1    Data Dictionary \nCHAPTER 5 \n22  to  23 \n5. IMPLEMENTATION CODES & SCREENSHOT \n24 \n5.1    Introduction \n24 \n5.2    Main source code \n24 \n5.3    Implementation codes & screenshots \nCHAPTER 6 \n25  to  69 \n6. Test & Report \n70 \n6.1    Testing Approach \n70 \n6.2    Test Report \nCHAPTER 7 \n71 \n7. Conclusion & Reference \n72 \n7.1    Conclusion \n72 \n7.2    Future scope \n7.3    Reference                                                                                                        \n73 \n74 \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 8,
+    "text": "BCA SEM-5                                                                            FOOD DONATION AND MANAGEMENT SYSTEM              \n \n                                      1 \n243180601050/243180601027               MAKWANA DHRUVI/GAJARE SUJAL \n                               \nChapter 1 \nIntroduction \n \n1.1 Introduction \nThe Food Donation Management System is a web-based application designed to reduce food \nwaste by connecting food donors with NGOs and volunteers. It provides a convenient \nplatform where individuals, restaurants, hotels, caterers, and event organizers can donate \nsurplus food. Registered NGOs and volunteers can view available food donations, collect \nthem, and distribute them to people in need. The system aims to improve food management, \nreduce hunger, and promote social responsibility. \n \n1.2 Description \nThe Food Donation Management System is developed to minimize food wastage and ensure \nthat surplus food reaches needy people. Every day, a significant amount of edible food is \ndiscarded by restaurants, hotels, caterers, event organizers, and households, while many \npeople struggle to obtain sufficient food. This system serves as a bridge between food donors \nand NGOs or volunteers responsible for collecting and distributing donated food. \n \nThe application allows donors to register and submit details about the available food, \nincluding the type of food, quantity, pickup location, and the time until which the food \nremains safe for consumption. These details are immediately made available to registered \nNGOs and volunteers, enabling them to respond quickly and arrange timely food collection. \n \nNGOs and volunteers can browse available food donations, accept donation requests, and \nupdate the status of food collection and delivery. The system maintains records of donations, \npickups, and completed distributions, ensuring transparency, accountability, and proper \nmonitoring of all activities. \n \nThe administrator manages users, verifies donation records, and oversees the overall \nfunctioning of the system. By providing a secure, efficient, and user-friendly platform, the \nFood Donation Management System helps reduce food waste, supports charitable \norganizations, and contributes to the welfare of society. \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 9,
+    "text": "BCA SEM-5                                                                            FOOD DONATION AND MANAGEMENT SYSTEM              \n \n                                      2 \n243180601050/243180601027               MAKWANA DHRUVI/GAJARE SUJAL \n                               \n \n1.3 Purpose \n1. Reduce Food Wastage \nThe system helps reduce food wastage by enabling donors to donate surplus food \ninstead of discarding it. \n2. Connect Donors and NGOs \nIt provides a common platform where food donors can easily connect with NGOs and \nvolunteers for food collection and distribution. \n3. Simplify the Donation Process \nThe application simplifies the donation process by allowing users to submit food \ndetails, manage donations, and track requests online. \n4. Help Needy People \nThe primary objective is to ensure that safe and fresh food reaches needy people on \ntime, thereby reducing hunger and supporting society. \n5. Maintain Transparency and Accountability \nThe system maintains complete records of food donations, pickups, and distributions. \nThis ensures transparency in the donation process, helps administrators monitor \nactivities, and builds trust among donors, NGOs, and volunteers. \n \n \n \n \n \n \n \n \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 10,
+    "text": "BCA SEM-5                                                                            FOOD DONATION AND MANAGEMENT SYSTEM              \n \n                                      3 \n243180601050/243180601027               MAKWANA DHRUVI/GAJARE SUJAL \n                               \nChapter 2 \nSurvey of Technology \n2.1 Frontend \nFrontend is the visible part of the application that users interact with. \nTechnology Used: \n➢ HTML5 \n➢ CSS3 \n➢ JavaScript \n➢ Bootstrap \n \n2.2 Backend \nBackend manages the application's logic and processes user requests. \nTechnology Used: \n➢ PHP \n \n2.3 Database \nA database stores and manages the application's data. \nTechnology Used: \n➢ MySQL \n \n \n \n \n \n \n \n \n \n \n \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 11,
+    "text": "BCA SEM-5                                                                            FOOD DONATION AND MANAGEMENT SYSTEM              \n \n                                      4 \n243180601050/243180601027               MAKWANA DHRUVI/GAJARE SUJAL \n                               \nChapter 3 \nRequirement Analysis \n3.1 Requirement Analysis \n• Problem Definition \n \nA large quantity of edible food is wasted every day while millions of people suffer from \nhunger. Currently, there is no centralized platform that efficiently connects food donors \nwith NGOs and volunteers who can distribute surplus food. The Food Donation \nManagement System addresses this issue by providing a digital platform that enables food \ndonation, management, and timely distribution. \n \n \n• Non-Functional Requirements \n \n➢ User-friendly interface \n➢ Fast response time \n➢ Secure login \n➢ Reliable database \n➢ Data privacy \n➢ Easy maintenance \n \n \n• Software and Hardware Requirements \nHardware Requirements \n➢ Processor: Intel Core i3 or above \n➢ RAM: 4 GB Minimum \n➢ Hard Disk:  100 GB \n➢ Internet Connection \n \n \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 12,
+    "text": "BCA SEM-5                                                                            FOOD DONATION AND MANAGEMENT SYSTEM              \n \n                                      5 \n243180601050/243180601027               MAKWANA DHRUVI/GAJARE SUJAL \n                               \n \nSoftware Requirements \n➢ Windows 10/11 \n➢ XAMPP Server \n➢ PHP \n➢ MySQL \n➢ HTML5 \n➢ CSS3 \n➢ JavaScript \n➢ Visual Studio Code \n \nOperating System Requirements \n➢ Windows 10/11 \n➢ Linux (Optional) \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 13,
+    "text": "BCA SEM 5                                                                                    FOOD DONATION MANAGEMENT SYSYTEM \n \n \n \n \n6 \n243180601050/243180601027             MAKWANA DHRUVI/GAJARE SUJAL \n \n3.2 Feasibility Study \n \nA feasibility study is the process of evaluating whether a proposed project is practical and \npossible to implement. It analyzes the project's technical, economic, operational, legal, and \ntime-related aspects to determine its success before development begins. \n \n• Introduction \n \nA feasibility study is an important phase in system development that is conducted before \nthe implementation of a project. It helps determine whether the proposed system is \npractical, achievable, and beneficial. The study evaluates different aspects such as technical \ncapability, development cost, operational efficiency, project schedule, and legal \nrequirements. It also helps identify possible risks and ensures that the project can be \ncompleted successfully using the available resources. For the Food Donation Management \nSystem, the feasibility study confirms that the project is suitable for development and can \neffectively achieve its objectives. \n \n• 2. Technical Feasibility \n \nThe Food Donation Management System is technically feasible because it is developed \nusing widely accepted web technologies such as HTML5, CSS3, JavaScript, Bootstrap, \nPHP, and MySQL. These technologies are stable, reliable, and suitable for developing a \nsecure and efficient web application. The project can be developed using XAMPP Server \nand Visual Studio Code on a standard computer without requiring expensive hardware or \nsoftware. Since all the required tools are open source and well documented, the \ndevelopment process becomes easier, and any technical issues can be resolved quickly. The \nsystem is capable of handling user registration, food donation management, NGO \noperations, and database management effectively, making it technically suitable for \nimplementation. \n \n \n \n \n \n \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 14,
+    "text": "BCA SEM 5                                                                                    FOOD DONATION MANAGEMENT SYSYTEM \n \n \n \n \n7 \n243180601050/243180601027             MAKWANA DHRUVI/GAJARE SUJAL \n \n \n• 3. Economic Feasibility \n \nThe Food Donation Management System is economically feasible because the cost of \ndeveloping and maintaining the system is very low. The project uses open-source \ntechnologies such as PHP, MySQL, XAMPP, Bootstrap, and Visual Studio Code, which \nare available free of cost. Therefore, there is no need to purchase expensive software \nlicenses or development tools. The only basic requirements are a computer, an internet \nconnection, and minimal maintenance expenses. The system also provides significant \nsocial benefits by reducing food wastage, improving food distribution, and helping NGOs \nmanage donations more efficiently. Thus, the overall benefits of the project are much \ngreater than its development and operational costs. \n \n \n• 4. Operational Feasibility \n \nThe Food Donation Management System is operationally feasible because it is designed \nwith a simple, user-friendly, and easy-to-understand interface. Donors can easily register, \nlog in, add food donation details, and track their donations. NGOs and volunteers can view \navailable food, accept donation requests, update collection status, and distribute food to \nneedy people. The administrator can manage users, monitor donation records, verify \ninformation, and generate reports whenever required. The system reduces manual \npaperwork, improves communication between donors and NGOs, and increases \ntransparency in the donation process. Since the application is easy to operate, users require \nvery little training, making it suitable for practical implementation. \n \n• 5. Schedule Feasibility \n \nThe project is feasible to complete within the time allocated for the BCA semester. The \ndevelopment process is divided into different phases such as requirement analysis, system \ndesign, database design, coding, testing, debugging, and final implementation. Each phase \ncan be completed according to the planned schedule with proper time management. The \ntechnologies used in the project are easy to learn and implement, which helps reduce \ndevelopment time. Regular testing and continuous monitoring ensure that errors are \nidentified and corrected on time. Therefore, the Food Donation Management System can \nbe completed successfully within the specified academic timeline. \n \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 15,
+    "text": "BCA SEM 5                                                                                    FOOD DONATION MANAGEMENT SYSYTEM \n \n \n \n \n8 \n243180601050/243180601027             MAKWANA DHRUVI/GAJARE SUJAL \n \n• 6. Legal Feasibility \n \nThe Food Donation Management System is legally feasible because it follows general \nlegal and ethical standards related to software development and data management. The \nsystem protects users' personal information by providing secure login and proper \ndatabase management. All donation records are maintained accurately to ensure \ntransparency and accountability. The application uses the collected information only \nfor food donation, collection, and distribution purposes and does not misuse user data. \nSince the system is developed using legally available open-source software and follows \nstandard data privacy practices, it does not violate any legal or regulatory requirements. \n \n \n• 7. Overall Feasibility Conclusion: \n \nThe feasibility study shows that the Food Donation Management System is practical, \nreliable, and suitable for implementation. The project is technically feasible because it uses \nmodern and open-source web technologies. It is economically feasible due to its low \ndevelopment and maintenance cost. The system is operationally feasible as it provides a \nsimple and user-friendly interface for donors, NGOs, and administrators. It is also feasible \nto complete within the planned project schedule and follows legal and ethical standards for \ndata privacy and software development. Therefore, the Food Donation Management \nSystem is a feasible project that can be successfully developed and implemented to reduce \nfood wastage and support efficient food distribution. \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 16,
+    "text": "BCA SEM-5 \n \nFOOD DONATION AND MANAGEMENT SYSTEM \n9 \n243180601050/243180601027            MAKWANA DHRUVI/GAJARE SUJAL \n3.3 Flowchart Diagram – Description \nThe flowchart represents the complete working process of the Food Donation Management \nSystem. The process starts when the user opens the system and registers or logs in as a \nDonor/User, NGO, or Admin. After login, the user selects their respective role. \n✓  Donor/User: Can add food donation details, view donation history, and    edit or delete \ndonations. \n✓  NGO: Can view available food donations, accept suitable donations, and view \naccepted donations. \n✓  Admin: Can manage donations, donors/users, NGOs, and view system reports. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+    "image_count": 1,
+    "images": [
+      749
+    ]
+  },
+  {
+    "page": 17,
+    "text": "BCA SEM-5 \n \nFOOD DONATION AND MANAGEMENT SYSTEM \n10 \n243180601050/243180601027            MAKWANA DHRUVI/GAJARE SUJAL \n 3.4 DFD All Diagrams \n \nDFD Level 0(Context Diagram) –  Description \nThe DFD Level 0 (Context Diagram) shows the overall data flow between the Food Donation \nManagement System and its three main external entities: Donor/User, NGO, and Admin. \n \n✓ Donor/User: Registers or logs in, provides food donation details such as food \ntype, quantity, and pickup address. The user can also edit or delete donations \nand receives donation status and history. \n✓ NGO: Registers or logs in, requests or accepts available food donations, and \nreceives information about available donations and their current status. \n✓ Admin: Manages users, NGOs, donations, and the overall system. The Admin \nalso receives reports and system data for monitoring and management. \n \n \n \n \n \n \n \n",
+    "image_count": 1,
+    "images": [
+      790
+    ]
+  },
+  {
+    "page": 18,
+    "text": "BCA SEM-5 \n \nFOOD DONATION AND MANAGEMENT SYSTEM \n11 \n243180601050/243180601027            MAKWANA DHRUVI/GAJARE SUJAL \nDFD Level 1 – Admin – Description \nThe Admin Module of the Food Donation Management System provides the administrator with \naccess to the dashboard and allows the management of donors, donations, NGOs, and logout. \n1. Dashboard: The admin logs in and accesses the admin dashboard. \n2. Donors: The admin can view and manage donor information. \n3. Donations: The admin can view and manage food donation information. \n4. NGOs: The admin can view and manage NGO information. \n5. Logout:The admin logs out of the system and the session ends.→ END \nData Stores: \nD1 – Admin: Stores admin details. \nD4 – Users (Donors): Stores donor details. \nD2 – Donations: Stores food donation details. \nD3 – NGOs: Stores NGO details. \n \n \n \n \n",
+    "image_count": 1,
+    "images": [
+      819
+    ]
+  },
+  {
+    "page": 19,
+    "text": "BCA SEM-5 \n \nFOOD DONATION AND MANAGEMENT SYSTEM \n12 \n243180601050/243180601027            MAKWANA DHRUVI/GAJARE SUJAL \nDFD Level 1 – Donor – Description \nThe Donor Module of the Food Donation Management System allows the donor to access the \ndashboard, add donations, view their donations, manage their profile, check donation history, \nand log out. \n1. Dashboard: The donor logs in and accesses the donor dashboard. \n2. Add Donation: The donor can add a new food donation. \n3. My Donations: The donor can view their submitted donations. \n4. Profile: The donor can view and manage their profile details. \n5. History: The donor can view their previous donation history, including donation status. \n6. Logout: The donor logs out of the system and the session ends.→ END \nData Stores: \nD4 – Users (Donors): Stores donor/user details. \nD2 – Donations: Stores food donation details, including Pending, Accepted, and Completed \nstatus. \n",
+    "image_count": 1,
+    "images": [
+      841
+    ]
+  },
+  {
+    "page": 20,
+    "text": "BCA SEM-5 \n \nFOOD DONATION AND MANAGEMENT SYSTEM \n13 \n243180601050/243180601027            MAKWANA DHRUVI/GAJARE SUJAL \nDFD Level 1 – NGO – Description \nThe NGO Module of the Food Donation Management System allows the NGO to access the \ndashboard, view available donations, accept donations, manage its profile, and log out. \n1. Dashboard: The NGO logs in and accesses the NGO dashboard. \n2. Available Donations: The NGO can view food donations that are available for acceptance. \n3. Accepted Donation: The NGO can accept a selected donation and view its accepted \ndonation details. \n4. NGO Profile: The NGO can view and manage its profile information. \n5. Logout: The NGO logs out of the system and the session ends.→ END \nData Stores \nD3 – NGO: Stores NGO details. \nD2 – Donations: Stores donation details, including Pending, Accepted, and Completed status. \n \n \n",
+    "image_count": 1,
+    "images": [
+      858
+    ]
+  },
+  {
+    "page": 21,
+    "text": "BCA SEM-5 \n \nFOOD DONATION AND MANAGEMENT SYSTEM \n14 \n243180601050/243180601027            MAKWANA DHRUVI/GAJARE SUJAL \nDFD Level 2 – Admin – Description \nThe Admin Module of the Food Donation Management System allows the administrator to \nmanage donors, donations, NGOs, and log out from the system. \n2.1 Manage Donors: The admin can view and manage donor information such as Donor ID, \nName, Email, Phone, and Role. The donor information is read from or written to the D4 – Users \n(Donors) data store. \n3.1 Manage Donations: The admin can view and manage donation information such as \nDonation ID, Food Name, Quantity, Address, and Donation Status. The donation information \nis read from or written to the D2 – Donations data store. \n4.1 Manage NGOs: The admin can view and manage NGO information such as NGO ID, \nName, Email, Phone, and Address. The NGO information is read from or written to the D3 – \nNGOs data store. \n5.1 Logout: The admin can log out after completing the required activities. The system ends \nthe current session and the process moves to END. \nData Stores: \nD1 – Admin: Stores admin details. \nD4 – Users (Donors): Stores donor details such as Donor ID, Name, Email, Phone, and Role. \nD2 – Donations: Stores donation details such as Donation ID, Food Name, Quantity, Address, \nand Donation Status. \nD3 – NGOs: Stores NGO details such as NGO ID, Name, Email, Phone, and Address. \n \n",
+    "image_count": 1,
+    "images": [
+      876
+    ]
+  },
+  {
+    "page": 22,
+    "text": "BCA SEM-5 \n \nFOOD DONATION AND MANAGEMENT SYSTEM \n15 \n243180601050/243180601027            MAKWANA DHRUVI/GAJARE SUJAL \nDFD Level 2 – Donor – Description \nThe Donor Module of the Food Donation Management System allows the donor to add food \ndonations, view their donations, manage their profile, check donation history, and log out from \nthe system. \n2.1 Add Donation: The donor can add a new food donation by entering details such as Food \nName, Quantity, Address, Date, and Description. The donation information is stored in the D2 \n– Donations data store. \n3.1 My Donations: The donor can view the donations they have submitted. The details include \nID, Food Name, Quantity, Address, Date, Status, and Certificate. This information is retrieved \nfrom and managed through the D2 – Donations data store. \n4.1 My Profile: The donor can view and update their personal profile information, including \nName, Email, Mobile, and Address. This information is stored in the D4 – Users data store. \n5.1 Donation History: The donor can view their previous donation records and their current \nstatus. The details include ID, Food Name, Quantity, Date, and Status. The donation history is \nretrieved from the D2 – Donations data store. \n6.1 Logout: The donor can log out after completing their activities. The system ends the current \nsession and the process moves to END. \nData Stores: \nD2 – Donations: Stores food donation details such as donation ID, food name, quantity, pickup \naddress, date, status, and certificate. \nD4 – Users: Stores donor/user details such as name, email, mobile number, and address. \n \n",
+    "image_count": 1,
+    "images": [
+      894
+    ]
+  },
+  {
+    "page": 23,
+    "text": "BCA SEM-5 \n \nFOOD DONATION AND MANAGEMENT SYSTEM \n16 \n243180601050/243180601027            MAKWANA DHRUVI/GAJARE SUJAL \nDFD Level 2 – NGO – Description \nThe NGO Module of the Food Donation Management System allows the NGO to access the \ndashboard, view available donations, manage accepted donations, update NGO profile details, \nand log out from the system. \n2.1 Available Donations: The NGO can view all available food donations in the system. The \ndetails include ID, Donor Name, Food Name, Quantity, Address, Date, and Action. The \ndonation information is read from or written to the D2 – Donations data store. \n3.1 Accepted Donations: The NGO can view the donations that it has accepted. The details \ninclude ID, Food Name, Quantity, Address, Donation Date, and Status. The accepted donation \ninformation and its status are stored and updated in the D2 – Donations data store. \n4.1 NGO Profile: The NGO can view and update its profile information, including NGO \nName, Email, Phone, and Address. This information is read from or written to the D3 – NGOs \ndata store. \n5.1 Logout: The NGO can log out after completing its activities. The system ends the current \nsession and the process moves to END. \nData Stores: \nD2 – Donations: Stores food donation details, including donation ID, food name, quantity, \npickup address, date, and donation status. \nD3 – NGOs: Stores NGO details, including NGO name, email, phone, and address. \n \n \n",
+    "image_count": 1,
+    "images": [
+      911
+    ]
+  },
+  {
+    "page": 24,
+    "text": "BCA SEM-5 \n \nFOOD DONATION AND MANAGEMENT SYSTEM \n17 \n243180601050/243180601027            MAKWANA DHRUVI/GAJARE SUJAL \n3.5 ER Diagram – Description \nThe ER (Entity-Relationship) Diagram represents the database structure of the Food Donation \nManagement System. It shows the main entities, their attributes, primary/foreign keys, and \nrelationships between them. \n✓ Users: Stores donor/user information such as ID, name, email, password, phone, \naddress, and role. A user can make multiple donations. \n✓ Donations: Stores donation details such as donation ID, donor ID, food name, quantity, \npickup address, donation date, and status. Each donation is associated with a donor and \ncan be accepted by an NGO. \n✓ NGO: Stores NGO information such as ID, NGO name, email, password, address, and \nphone. An NGO can accept multiple donations. \n✓ Admin: Stores administrator details such as ID, username, and password. The Admin \nmanages users, donations, and NGOs. \n Relationships: \n✓ Users → Makes → Donations: One user can make many donations (1:N). \n✓ NGO → Accepts → Donations: One NGO can accept many donations (1:N). \n✓ Admin → Manages → Users, Donations, and NGOs: Admin manages the major entities \nof the system. \n \n \n \n \n",
+    "image_count": 1,
+    "images": [
+      928
+    ]
+  },
+  {
+    "page": 25,
+    "text": "BCA SEM-5 \n \nFOOD DONATION AND MANAGEMENT SYSTEM \n18 \n243180601050/243180601027            MAKWANA DHRUVI/GAJARE SUJAL \n3.6 State Chart Diagram – Description \nThe State Chart Diagram represents the different states of a food donation throughout its \ncomplete lifecycle in the Food Donation Management System. It shows how a donation \nchanges from one state to another based on actions performed by the Donor, NGO, or System. \n 1. New Donation: The Donor enters and submits the food donation details. If the details are \ninvalid or incomplete, the donation is corrected and resubmitted. \n 2. Pending: After submission, the donation remains pending until it is reviewed by the NGO. \n 3. Accepted: When the NGO accepts the donation, its status changes to accepted. It can also \nbe cancelled before pickup. \n 4. In Transit: After the pickup is scheduled, the donation is collected and transported to the \nNGO. \n 5. Completed: When the food is successfully delivered to the NGO, the donation is marked \nas completed. \n 6. Cancelled: A donation may be cancelled by the Donor, NGO, or System. The Donor can \ncorrect the details and resubmit it when required. \n 7. Archived: After completion, the donation record is automatically archived for future history \nand reports. \n \n \n \n",
+    "image_count": 1,
+    "images": [
+      966
+    ]
+  },
+  {
+    "page": 26,
+    "text": "BCA SEM-5 \n \nFOOD DONATION AND MANAGEMENT SYSTEM \n19 \n243180601050/243180601027            MAKWANA DHRUVI/GAJARE SUJAL \n3.7 Sequence Diagram – Description \nThe Sequence Diagram represents the sequence of interactions between the Donor/User, NGO, \nAdmin, System (UI), Application (Server), and Database in the Food Donation Management \nSystem. \n✓ Register/Login: The Donor/User registers or logs in. The System validates the \ncredentials through the Application Server, which checks the user in the \nDatabase and returns a successful login response. \n✓ Add Donation: The Donor/User enters food details. The System sends the \ndonation to the Application Server, which stores it in the Database and returns \na success message. \n✓ View Available Donations: The NGO requests available donations. The \nApplication Server fetches donation data from the Database and sends the \ndonation list to the NGO. \n✓ Accept Donation: The NGO selects and accepts a donation. The Application \nServer updates the donation status to Accepted in the Database and sends \nconfirmation to the NGO. \n✓ Generate Reports: The Admin requests reports. The Application Server fetches \nthe required data from the Database and displays the generated reports to the \nAdmin. \n \n \n \n \n",
+    "image_count": 1,
+    "images": [
+      984
+    ]
+  },
+  {
+    "page": 27,
+    "text": "BCA SEM-5 \n \nFOOD DONATION AND MANAGEMENT SYSTEM \n20 \n243180601050/243180601027            MAKWANA DHRUVI/GAJARE SUJAL \n3.8 Use Case Diagram – Description \nThe Use Case Diagram represents the different functions of the Food Donation Management \nSystem and shows how the three main actors — Donor/User, NGO, and Admin — interact with \nthe system. \n✓ Donor/User: Can register or log in, add food donation details, view their donations \nand status, and edit or delete their donations. \n✓ NGO: Can register or log in, view available donations, accept suitable donations, and \nview accepted donations along with their status. \n✓ Admin: Has control over the system and can manage donors/users, NGOs, donations, \nand view reports and the dashboard. \n \n \n \n \n \n \n \n \n \n",
+    "image_count": 1,
+    "images": [
+      1014
+    ]
+  },
+  {
+    "page": 28,
+    "text": "BCA SEM-5 \n \nFOOD DONATION AND MANAGEMENT SYSTEM \n21 \n243180601050/243180601027            MAKWANA DHRUVI/GAJARE SUJAL \n 3.9 Event Table – Description \nThe Event Table describes the important events and activities that occur in the Food Donation \nManagement System. It shows the event name, trigger, source, system response, and \ndestination for each event. \n✓ User Registration & Login: Users, Donors, NGOs, and Admins can register and log \nin. The system validates credentials and creates a user session. \n✓ Donation Management: The Donor/User can add and view food donations. The \nsystem validates and stores the donation details in the database. \n✓ NGO Activities: The NGO can view available donations, accept donations, mark them \nas picked up, and confirm delivery. The system updates the donation status accordingly. \n✓ Admin Activities: The Admin can generate reports and manage users and NGOs by \nadding, editing, or deleting records. \n✓ Logout: Any logged-in user can log out. The system destroys the session and redirects \nthe user to the login page. \n \n",
+    "image_count": 1,
+    "images": [
+      1042
+    ]
+  },
+  {
+    "page": 29,
+    "text": "BCA SEM-5                                                                            FOOD DONATION AND MANAGEMENT SYSTEM \n22 \n243180601050/243180601027             MAKWANA DHRUVI/GAJARE SUJAL \nChapter 4 \nData Dictionary \n4.1 Data Dictionary \nA Data Dictionary defines the logical structure and description of all data elements used in \nthe Food Donation Management System. \nIt lists all entities (tables), their fields, data types, primary keys, foreign keys, and brief \ndescriptions. \nThe main tables used in the system are Admin, Donations, NGO, and Users. \nThis helps developers and users understand how data is organized, stored, and related within \nthe Food Donation Management System. \n \n1. admin: \n \n \n \n \n \n2. donations: \n \n \n \n \n \n",
+    "image_count": 2,
+    "images": [
+      1082,
+      1083
+    ]
+  },
+  {
+    "page": 30,
+    "text": "BCA SEM-5                                                                            FOOD DONATION AND MANAGEMENT SYSTEM \n23 \n243180601050/243180601027             MAKWANA DHRUVI/GAJARE SUJAL \n \n3. ngo: \n \n \n \n \n \n4. users: \n \n",
+    "image_count": 2,
+    "images": [
+      1083,
+      1112
+    ]
+  },
+  {
+    "page": 31,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n24 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nChapter 5 \nImplementation \n5.IMPLEMENTATION \n(Main Source Code, Implementation Details & Screenshots) \n \n5.1 Introduction \nThe Food Donation Management System is a web-based application developed using PHP and MySQL. \nThe system provides separate modules for Admin, Donor and NGO. Donors can register, log in, add food \ndonations, view their donation information and generate a certificate for accepted donations. NGOs can \nregister, log in, view available donations and accept donations. Admin provides management functions for \ndonors, donations and NGOs. \n \n5.2 Main Source Code Included \nAs requested, the Implementation document contains the main project PHP files only. The remaining \nfunctional pages are represented through their screenshots in the implementation section. \n• index.php — Home Page \n• admin_register.php — Admin Registration \n• register.php — Donor Registration \n• ngo_register.php — NGO Registration \n• admin_login.php — Admin Login \n• login.php — Donor Login \n• ngo_login.php — NGO Login \n• admin/dashboard.php — Admin Dashboard \n• donor/dashboard.php — Donor Dashboard \n• ngo/dashboard.php — NGO Dashboard \n• certificate.php — Donation Certificate \n• logout.php — Logout \n \n \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 32,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n25 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n5.3 Main Source codes & Screenshots \n \nFigure 1: Home Page \n \n \nCode Explanation: \n<!DOCTYPE html> \n<html lang=\"en\"> \n<head> \n  \n<meta charset=\"UTF-8\"> \n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> \n  \n<title>Food Donation Management System</title> \n  \n<link rel=\"stylesheet\" href=\"css/style.css\"> \n",
+    "image_count": 2,
+    "images": [
+      1211,
+      1212
+    ]
+  },
+  {
+    "page": 33,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n26 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n \n \n  \n<link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css\"> \n  \n</head> \n  \n<body> \n  \n<header> \n  \n<div class=\"logo\"> \n<h2>🍱 Food Donation</h2> \n</div> \n  \n<nav> \n  \n<a href=\"#\">Home</a> \n  \n<a href=\"#about\">About</a> \n  \n<a href=\"#services\">Services</a> \n  \n<a href=\"#contact\">Contact</a> \n  \n<a href=\"#\" onclick=\"openLogin()\">Login</a> \n  \n<a href=\"#\" onclick=\"openRegister()\">Register</a> \n  \n</nav> \n  \n</header> \n  \n<section class=\"hero\"> \n  \n<h1>Donate Food<br>Save Lives</h1> \n  \n<p> \n  \nTogether we can reduce food waste and help needy people with fresh food. \n  \n</p> \n  \n<a href=\"register.php\" class=\"btn\">Donate Now</a> \n  \n</section> \n  \n<section id=\"services\"> \n  \n<h2>Our Services</h2> \n  \n<div class=\"cards\"> \n  \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 34,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n27 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n<div class=\"card\"> \n  \n<h3>🍛 Food Donation</h3> \n  \n<p> \nDonate extra food easily to nearby NGOs. \n</p> \n  \n</div> \n  \n<div class=\"card\"> \n  \n<h3>🚚 Fast Collection</h3> \n  \n<p> \n  \nNGOs collect food quickly from donors. \n  \n</p> \n  \n</div> \n  \n<div class=\"card\"> \n  \n<h3>  Help People</h3> \n  \n<p> \n  \nSupport poor and hungry people with your donations. \n  \n</p> \n  \n</div> \n  \n</div> \n  \n</section> \n  \n<section id=\"about\"> \n  \n<h2>About Us</h2> \n  \n<p style=\"text-align:center;font-size:18px;line-height:30px;\"> \n  \nFood Donation Management System helps restaurants, hotels and individuals donate surplus \n food to NGOs and needy people. \n  \n</p> \n  \n</section> \n  \n<section id=\"contact\"> \n  \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 35,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n28 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n<h2>Contact Us</h2> \n  \n<div class=\"cards\"> \n  \n<div class=\"card\"> \n  \n<h3>Email</h3> \n<p>foodcare@gmail.com</p> \n</div> \n  \n<div class=\"card\"> \n  \n<h3>Phone</h3> \n<p>+91 9876543210</p> \n</div> \n  \n<div class=\"card\"> \n  \n<h3>Location</h3> \n<p>Ahmedabad, Gujarat</p> \n</div> \n \n</div> \n</section> \n  \n<footer> \n <p><b>Food Donation • Reducing Food Waste, Supporting Communities</b></p> \n  <span>Your kindness can make someone's day better.</span> \n</footer> \n  \n<!-- LOGIN POPUP --> \n  \n<div id=\"loginPopup\" \n     style=\"display:none; position:fixed; top:0; left:0; \n     width:100%; height:100%; background:rgba(0,0,0,0.65); \n     z-index:99999; justify-content:center; align-items:center;\"> \n  \n    <div style=\"width:350px; max-width:90%; background:white; \n    padding:28px; border-radius:18px; text-align:center; \n    box-shadow:0 15px 40px rgba(0,0,0,0.30);\"> \n  \n        <h2 style=\"color:#214d2b; margin-bottom:25px;\"> \n            Select Login \n        </h2> \n  \n        <a href=\"admin_login.php\" \n           style=\"display:flex; align-items:center; padding:15px; \n           margin:10px 0; background:#f2faee; \n           border:1px solid #c9dfc2; border-radius:12px; \n           color:#285b31; text-decoration:none; font-weight:600;\"> \n            \n             &nbsp; Admin Login \n           <span style=\"margin-left:auto;\">›</span> \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 36,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n29 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n        </a> \n  \n        <a href=\"login.php\" \n           style=\"display:flex; align-items:center; padding:15px; \n           margin:10px 0; background:#f2faee; \n           border:1px solid #c9dfc2; border-radius:12px; \n           color:#285b31; text-decoration:none; font-weight:600;\"> \n            \n           👤 &nbsp; Donor Login \n           <span style=\"margin-left:auto;\">›</span> \n        </a> \n  \n        <a href=\"ngo_login.php\" \n           style=\"display:flex; align-items:center; padding:15px; \n           margin:10px 0; background:#f2faee; \n           border:1px solid #c9dfc2; border-radius:12px; \n           color:#285b31; text-decoration:none; font-weight:600;\"> \n            \n           🏢 &nbsp; NGO Login \n           <span style=\"margin-left:auto;\">›</span> \n        </a> \n  \n        <button onclick=\"closeLogin()\" \n                style=\"margin-top:20px; padding:11px 30px; \n                background:white; border:2px solid #6da85c; \n                border-radius:10px; color:#315d35; \n                cursor:pointer;\"> \n            Close \n        </button> \n    </div> \n</div> \n  \n  \n<!-- REGISTER POPUP --> \n  \n<div id=\"registerPopup\" \n     style=\"display:none; position:fixed; top:0; left:0; \n     width:100%; height:100%; background:rgba(0,0,0,0.65); \n     z-index:99999; justify-content:center; align-items:center;\"> \n  \n    <div style=\"width:350px; max-width:90%; background:white; \n    padding:28px; border-radius:18px; text-align:center; \n    box-shadow:0 15px 40px rgba(0,0,0,0.30);\"> \n  \n        <h2 style=\"color:#214d2b; margin-bottom:25px;\"> \n            Select Register \n        </h2> \n  \n        <a href=\"admin_register.php\" \n           style=\"display:flex; align-items:center; padding:15px; \n           margin:10px 0; background:#f2faee; \n           border:1px solid #c9dfc2; border-radius:12px; \n           color:#285b31; text-decoration:none; font-weight:600;\"> \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 37,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n30 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n            \n             &nbsp; Admin Register \n           <span style=\"margin-left:auto;\">›</span> \n        </a> \n  \n        <a href=\"register.php\" \n           style=\"display:flex; align-items:center; padding:15px; \n           margin:10px 0; background:#f2faee; \n           border:1px solid #c9dfc2; border-radius:12px; \n           color:#285b31; text-decoration:none; font-weight:600;\"> \n            \n           👤 &nbsp; Donor Register \n           <span style=\"margin-left:auto;\">›</span> \n        </a> \n  \n        <a href=\"ngo_register.php\" \n           style=\"display:flex; align-items:center; padding:15px; \n           margin:10px 0; background:#f2faee; \n           border:1px solid #c9dfc2; border-radius:12px; \n           color:#285b31; text-decoration:none; font-weight:600;\"> \n            \n            🏢 &nbsp; NGO Register \n           <span style=\"margin-left:auto;\">›</span> \n        </a> \n  \n        <button onclick=\"closeRegister()\" \n                style=\"margin-top:20px; padding:11px 30px; \n                background:white; border:2px solid #6da85c; \n                border-radius:10px; color:#315d35; \n                cursor:pointer;\"> \n            Close \n        </button> \n  \n    </div> \n</div> \n<script> \n  \nfunction openLogin() { \n    document.getElementById(\"loginPopup\").style.display = \"flex\"; \n} \nfunction closeLogin() { \n    document.getElementById(\"loginPopup\").style.display = \"none\"; \n} \nfunction openRegister() { \n    document.getElementById(\"registerPopup\").style.display = \"flex\"; \n} \nfunction closeRegister() { \n    document.getElementById(\"registerPopup\").style.display = \"none\"; \n} \n</script> \n</body> \n</html>\n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 38,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n31 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nFigure 2: Register Role Selection \n \n \n \n \n",
+    "image_count": 1,
+    "images": [
+      1521
+    ]
+  },
+  {
+    "page": 39,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n32 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nFigure 3: Admin Register \n \n \nCode Explanation: \n<?php \ninclude(\"config/db.php\"); \n  \nif(isset($_POST['register'])) \n{ \n$name=$_POST['name']; \n$email=$_POST['email']; \n$password=$_POST['password']; \n$phone=$_POST['phone']; \n$address=$_POST['address']; \n  \n$role=\"admin\"; \n  \n$sql=\"INSERT INTO users(name,email,password,phone,address,role) \nVALUES('$name','$email','$password','$phone','$address','$role')\"; \n  \nif(mysqli_query($conn,$sql)) \n{ \necho \"<script>alert('Admin Registration Successful');window.location='admin_login.php';</script>\"; \n} \nelse \n{ \necho \"<script>alert('Admin Registration Failed');</script>\"; \n} \n} \n?> \n  \n",
+    "image_count": 1,
+    "images": [
+      1531
+    ]
+  },
+  {
+    "page": 40,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n33 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n<!DOCTYPE html> \n<html> \n<head> \n  \n<meta charset=\"UTF-8\"> \n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> \n  \n<title>Admin Register</title> \n  \n<link href=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css\" rel=\"stylesheet\"> \n  \n<link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css\"> \n  \n<style> \n  \nbody{ \nbackground:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)), \nurl('https://images.unsplash.com/photo-1488521787991-\ned7bbaae773c?auto=format&fit=crop&w=1500&q=80'); \n  \nbackground-size:cover; \nbackground-position:center; \n  \ndisplay:flex; \njustify-content:center; \nalign-items:center; \n  \nheight:100vh; \n} \n  \n.register-box{ \nwidth:500px; \nbackground:white; \npadding:35px; \nborder-radius:15px; \nbox-shadow:0 10px 25px rgba(0,0,0,.3); \n} \n  \nh2{ \ntext-align:center; \ncolor:#198754; \nmargin-bottom:20px; \n} \n  \n.btn-success{ \nwidth:100%; \nheight:45px; \n} \n  \n</style> \n</head> \n  \n<body> \n  \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 41,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n34 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n<div class=\"register-box\"> \n  \n<h2> \n<i class=\"fa-solid fa-shield-halved\"></i> \nAdmin Register \n</h2> \n  \n<form method=\"POST\"> \n  \n<input class=\"form-control mb-3\" \ntype=\"text\" \nname=\"name\" \nplaceholder=\"Full Name\" \nrequired> \n  \n<input class=\"form-control mb-3\" \ntype=\"email\" \nname=\"email\" \nplaceholder=\"Email\" \nrequired> \n  \n<input class=\"form-control mb-3\" \ntype=\"password\" \nname=\"password\" \nplaceholder=\"Password\" \nrequired> \n  \n<input class=\"form-control mb-3\" \ntype=\"text\" \nname=\"phone\" \nplaceholder=\"Phone Number\" \nrequired> \n  \n<textarea class=\"form-control mb-3\" \nname=\"address\" \nplaceholder=\"Address\"></textarea> \n  \n<button class=\"btn btn-success\" name=\"register\"> \n<i class=\"fa-solid fa-user-plus\"></i> \nRegister \n</button> \n  \n<br><br> \n  \n<p class=\"text-center\"> \nAlready have an account? \n<a href=\"admin_login.php\">Admin Login</a> \n</p> \n  \n</form> \n</div> \n  \n</body> \n</html> \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 42,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n35 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nFigure 4: Donor Register \n \n \n \nCode Explanation: \n<?php \ninclude(\"config/db.php\"); \n  \nif(isset($_POST['register'])) \n{ \n$name=$_POST['name']; \n$email=$_POST['email']; \n$password=$_POST['password']; \n$phone=$_POST['phone']; \n$address=$_POST['address']; \n$role=$_POST['role']; \n  \n$sql=\"INSERT INTO users(name,email,password,phone,address,role) \nVALUES('$name','$email','$password','$phone','$address','$role')\"; \n  \nif(mysqli_query($conn,$sql)) \n{ \necho \"<script>alert('Registration Successful');window.location='login.php';</script>\"; \n} \nelse \n{ \necho \"<script>alert('Registration Failed');</script>\"; \n} \n} \n?> \n  \n<!DOCTYPE html> \n",
+    "image_count": 1,
+    "images": [
+      1677
+    ]
+  },
+  {
+    "page": 43,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n36 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n<html> \n<head> \n  \n<meta charset=\"UTF-8\"> \n  \n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> \n  \n<title>Register</title> \n  \n<link href=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css\" rel=\"stylesheet\"> \n  \n<link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css\"> \n  \n<style> \n  \nbody{ \nbackground:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)), \nurl('https://images.unsplash.com/photo-1488521787991-\ned7bbaae773c?auto=format&fit=crop&w=1500&q=80'); \nbackground-size:cover; \nbackground-position:center; \ndisplay:flex; \njustify-content:center; \nalign-items:center; \nheight:100vh; \n} \n  \n.register-box{ \nwidth:500px; \nbackground:white; \npadding:35px; \nborder-radius:15px; \nbox-shadow:0 10px 25px rgba(0,0,0,.3); \n} \n  \nh2{ \ntext-align:center; \ncolor:#198754; \nmargin-bottom:20px; \n} \n  \n.btn-success{ \nwidth:100%; \nheight:45px; \n} \n  \n</style> \n  \n</head> \n  \n<body> \n  \n<div class=\"register-box\"> \n  \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 44,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n37 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n<h2><i class=\"fa-solid fa-user-plus\"></i>Donor Register</h2> \n  \n<form method=\"POST\"> \n  \n<input class=\"form-control mb-3\" type=\"text\" name=\"name\" placeholder=\"Full Name\" required> \n  \n<input class=\"form-control mb-3\" type=\"email\" name=\"email\" placeholder=\"Email\" required> \n  \n<input class=\"form-control mb-3\" type=\"password\" name=\"password\" placeholder=\"Password\" \nrequired> \n  \n<input class=\"form-control mb-3\" type=\"text\" name=\"phone\" placeholder=\"Phone Number\" required> \n  \n<textarea class=\"form-control mb-3\" name=\"address\" placeholder=\"Address\"></textarea> \n  \n<button class=\"btn btn-success\" name=\"register\"> \n<i class=\"fa-solid fa-user-plus\"></i> Register \n</button> \n  \n<br><br> \n  \n<p class=\"text-center\"> \nAlready have an account? \n<a href=\"login.php\">Login</a> \n</p> \n  \n</form> \n  \n</div> \n  \n</body> \n</html> \n \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 45,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n38 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nFigure 5: NGO Register \n \n \nCode Explanation: \n<?php \ninclude(\"config/db.php\"); \n  \nif(isset($_POST['register'])) \n{ \n    $ngo_name = $_POST['ngo_name']; \n    $email = $_POST['email']; \n    $password = $_POST['password']; \n    $address = $_POST['address']; \n    $phone = $_POST['phone']; \n  \n    $check = mysqli_query($conn,\"SELECT * FROM ngo WHERE email='$email'\"); \n  \n    if(mysqli_num_rows($check)>0) \n    { \n        echo \"<script>alert('Email already exists');</script>\"; \n    } \n    else \n    { \n        $insert = mysqli_query($conn,\"INSERT INTO ngo(ngo_name,email,password,address,phone) \n        VALUES('$ngo_name','$email','$password','$address','$phone')\"); \n  \n        if($insert) \n        { \n            echo \"<script> \n            alert('NGO Registered Successfully'); \n            window.location='ngo_login.php'; \n",
+    "image_count": 1,
+    "images": [
+      1802
+    ]
+  },
+  {
+    "page": 46,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n39 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n            </script>\"; \n        } \n        else \n        { \n            echo \"<script>alert('Registration Failed');</script>\"; \n        } \n    } \n} \n?> \n  \n<!DOCTYPE html> \n<html lang=\"en\"> \n<head> \n  \n<meta charset=\"UTF-8\"> \n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> \n  \n<title>NGO Register</title> \n  \n<link href=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css\" rel=\"stylesheet\"> \n<link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css\"> \n  \n<style> \n  \nbody{ \nbackground:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)), \nurl('https://images.unsplash.com/photo-1488521787991-\ned7bbaae773c?auto=format&fit=crop&w=1500&q=80'); \nbackground-size:cover; \nbackground-position:center; \ndisplay:flex; \njustify-content:center; \nalign-items:center; \nheight:100vh; \n} \n  \n.register-box{ \nwidth:500px; \nbackground:white; \npadding:35px; \nborder-radius:15px; \nbox-shadow:0 10px 25px rgba(0,0,0,.3); \n} \n  \nh2{ \ntext-align:center; \ncolor:#198754; \nmargin-bottom:20px; \n} \n  \n.form-control{ \nmargin-bottom:18px; \nheight:48px; \n}  \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 47,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n40 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \ntextarea.form-control{ \nheight:30px; \n} \n \n.btn-success{ \nwidth:100%; \nheight:45px; \n} \n  \na{ \ntext-decoration:none; \n} \n  \n</style> \n</head> \n  \n<body> \n  \n<div class=\"register-box\"> \n  \n<h2> \n<i class=\"fa-solid fa-building\"></i> NGO Register \n</h2> \n  \n<form method=\"POST\"> \n  \n<input class=\"form-control\" type=\"text\" name=\"ngo_name\" placeholder=\"NGO Name\" required> \n<input class=\"form-control\" type=\"email\" name=\"email\" placeholder=\"Email\" required> \n<input class=\"form-control\" type=\"password\" name=\"password\" placeholder=\"Password\" required> \n<input class=\"form-control\" type=\"text\" name=\"phone\" placeholder=\"Phone Number\" required> \n<textarea class=\"form-control\" name=\"address\" placeholder=\"Address\" required></textarea> \n  \n<button class=\"btn btn-success\" name=\"register\"> \n<i class=\"fa-solid fa-user-plus\"></i> Register \n</button> \n  \n<br><br> \n  \n<p class=\"text-center\"> \nAlready have an account? \n<a href=\"ngo_login.php\">Login</a> \n</p> \n  \n<div style=\"margin-top:20px;\"> \n<a href=\"index.php\" class=\"btn btn-secondary w-100\"> \n<i class=\"fa-solid fa-arrow-left\"></i> Back \n</a> \n</div> \n  \n</form> \n</div> \n  \n</body> \n</html> \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 48,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n41 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nFigure 6: Login Role Selection \n \n",
+    "image_count": 1,
+    "images": [
+      1948
+    ]
+  },
+  {
+    "page": 49,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n42 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nFigure 7: Admin Login \n \n \nCode Explanation: \n<?php \nsession_start(); \ninclude(\"config/db.php\"); \n  \nif(isset($_POST['login'])) \n{ \n    $username = trim($_POST['username']); \n    $password = trim($_POST['password']); \n  \n    $sql = \"SELECT * FROM admin WHERE username='$username' AND password='$password'\"; \n    $result = mysqli_query($conn, $sql); \n  \n    if(mysqli_num_rows($result) == 1) \n    { \n        $row = mysqli_fetch_assoc($result); \n  \n        $_SESSION['admin_id'] = $row['id']; \n  \n        header(\"Location: admin/dashboard.php\"); \n        exit(); \n    } \n    else \n    { \n        echo \"<script>alert('Invalid Username or Password');</script>\"; \n    } \n} \n?> \n",
+    "image_count": 1,
+    "images": [
+      1956
+    ]
+  },
+  {
+    "page": 50,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n43 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n<!DOCTYPE html> \n<html> \n<head> \n<meta charset=\"UTF-8\"> \n<title>Admin Login</title> \n  \n<link href=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css\" rel=\"stylesheet\"> \n  \n<link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css\"> \n  \n<style> \nbody{ \n    background: \n    linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)), \n    url('https://images.unsplash.com/photo-1488521787991-\ned7bbaae773c?auto=format&fit=crop&w=1500&q=80'); \n  \n    background-size:cover; \n    background-position:center; \n    background-repeat:no-repeat; \n    height:100vh; \n  \n    display:flex; \n    justify-content:center; \n    align-items:center; \n} \n  \n.login-box{ \n    width:400px; \n    background:white; \n    padding:35px; \n    border-radius:15px; \n    box-shadow:0 10px 25px rgba(0,0,0,.3); \n} \n.login-box h2{ \n  \ntext-align:center; \n  \ncolor:#198754; \n  \nmargin-bottom:25px; \n  \n} \n  \n.form-control{ \n  \nmargin-bottom:18px; \n  \nheight:48px; \n  \n} \n  \n.btn-success{ \n  \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 51,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n44 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nwidth:100%; \n  \nheight:48px; \n  \nfont-size:18px; \n  \n} \n  \na{ \n  \ntext-decoration:none; \n  \n} \n</style> \n  \n</head> \n<body> \n  \n<div class=\"login-box\"> \n<h2 class=\"text-center text-success mb-4\"> \n    <i class=\"fa-solid fa-user-shield\"></i> Admin Login \n</h2> \n  \n<form method=\"POST\"> \n<input type=\"text\" name=\"username\" class=\"form-control mb-3\" placeholder=\"Username\" required> \n<input type=\"password\" name=\"password\" class=\"form-control mb-3\" placeholder=\"Password\" \nrequired> \n<button type=\"submit\" name=\"login\" class=\"btn btn-success w-100\"> \n    <i class=\"fa-solid fa-right-to-bracket\"></i> Login \n</button> \n  \n<div class=\"text-center mt-3\"> \n    <a href=\"forgot_password.php\">Forgot Password?</a> \n</div> \n  \n<p class=\"text-center mt-3\"> \n    Don't have an account? \n    <a href=\"admin_register.php\">Register</a> \n</p> \n  \n<div style=\"margin-top:25px;\"> \n    <a href=\"index.php\" class=\"btn btn-secondary w-100\"> \n        <i class=\"fa-solid fa-arrow-left\"></i> Back \n    </a> \n</div> \n  \n</form> \n  \n</div> \n  \n</body> \n</html> \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 52,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n45 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nFigure 8: Donor Login  \n \n \nCode Explanation: \n<?php \nsession_start(); \ninclude(\"config/db.php\"); \n  \nif(isset($_POST['login'])) \n{ \n$email=$_POST['email']; \n$password=$_POST['password']; \n  \n$query=mysqli_query($conn,\"SELECT * FROM users WHERE email='$email' AND \npassword='$password'\"); \n  \nif(mysqli_num_rows($query)>0) \n{ \n$row=mysqli_fetch_assoc($query); \n  \n$_SESSION['id']=$row['id']; \n$_SESSION['role']=$row['role']; \n  \nif($row['role']==\"admin\") \n{ \nheader(\"Location:admin/dashboard.php\"); \n} \nelseif($row['role']==\"ngo\") \n{ \nheader(\"Location:ngo/dashboard.php\"); \n} \n",
+    "image_count": 1,
+    "images": [
+      2100
+    ]
+  },
+  {
+    "page": 53,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n46 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nelse \n{ \nheader(\"Location:donor/dashboard.php\"); \n} \n} \nelse \n{ \necho \"<script>alert('Invalid Email or Password');</script>\"; \n} \n} \n?> \n  \n<!DOCTYPE html> \n<html lang=\"en\"> \n<head> \n  \n<meta charset=\"UTF-8\"> \n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> \n  \n<title>Login</title> \n  \n<link href=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css\" rel=\"stylesheet\"> \n<link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css\"> \n<style> \n  \nbody{ \nbackground:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)), \nurl('https://images.unsplash.com/photo-1488521787991-\ned7bbaae773c?auto=format&fit=crop&w=1500&q=80'); \n  \nbackground-size:cover; \nheight:100vh; \ndisplay:flex; \njustify-content:center; \nalign-items:center; \n} \n  \n.login-box{ \nwidth:400px; \nbackground:white; \npadding:35px; \nborder-radius:15px; \nbox-shadow:0 10px 25px rgba(0,0,0,.3); \n} \n  \n.login-box h2{ \ntext-align:center; \ncolor:#198754; \nmargin-bottom:25px; \n} \n  \n.form-control{ \nmargin-bottom:18px; \nheight:48px; \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 54,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n47 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n} \n \n.btn-success{ \nwidth:100%; \nheight:48px; \nfont-size:18px; \n} \n  \na{ \ntext-decoration:none; \n} \n  \n</style> \n</head> \n  \n<body> \n  \n<div class=\"login-box\"> \n \n<h2><i class=\"fa-solid fa-user\"></i> Donor Login</h2> \n  \n<form method=\"POST\"> \n  \n<input type=\"email\" class=\"form-control\" name=\"email\" placeholder=\"Enter Email\" required> \n<input type=\"password\" class=\"form-control\" name=\"password\" placeholder=\"Enter Password\" \nrequired> \n  \n<button class=\"btn btn-success\" name=\"login\"> \n<i class=\"fa-solid fa-right-to-bracket\"></i> \n  \nLogin \n</button> \n  \n<br> \n  \n<p class=\"text-center mt-3\"> \n    <a href=\"forgot_password.php\">Forgot Password?</a> \n</p> \n  \n<p class=\"text-center\"> \nDon't have an account? \n<a href=\"register.php\">Register</a> \n</p> \n  \n<div style=\"margin-top:25px;\"> \n    <a href=\"index.php\" class=\"btn btn-secondary w-100\"> \n        <i class=\"fa-solid fa-arrow-left\"></i> Back \n    </a> \n</div> \n</form> \n</div> \n</body> \n</html> \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 55,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n48 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nFigure 9: NGO Login \n \n \n \nCode Explanation: \n<?php \nsession_start(); \ninclude(\"config/db.php\"); \n  \nif(isset($_POST['login'])) \n{ \n    $email = $_POST['email']; \n    $password = $_POST['password']; \n  \n    $query = mysqli_query($conn,\"SELECT * FROM ngo WHERE email='$email' AND \npassword='$password'\"); \n  \n    if(mysqli_num_rows($query)>0) \n    { \n        $row = mysqli_fetch_assoc($query); \n  \n    $_SESSION['ngo_id'] = $row['id']; \n    $_SESSION['ngo_name'] = $row['ngo_name']; \n  \n        header(\"Location: ngo/dashboard.php\"); \n        exit(); \n    } \n    else \n    { \n        echo \"<script>alert('Invalid NGO Email or Password');</script>\"; \n    } \n} \n",
+    "image_count": 1,
+    "images": [
+      2244
+    ]
+  },
+  {
+    "page": 56,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n49 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n?> \n  \n<!DOCTYPE html> \n<html> \n<head> \n<meta charset=\"UTF-8\"> \n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> \n<title>NGO Login</title> \n  \n<link href=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css\" rel=\"stylesheet\"> \n  \n<link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css\"> \n  \n<style> \nbody{ \n    background: \n    linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)), \n    url('https://images.unsplash.com/photo-1488521787991-\ned7bbaae773c?auto=format&fit=crop&w=1500&q=80'); \n  \n    background-size: cover; \n    background-position: center; \n    background-repeat: no-repeat; \n    height: 100vh; \n  \n    display: flex; \n    justify-content: center; \n    align-items: center; \n} \n.login-box{ \n    width:400px; \n    background:white; \n    padding:35px; \n    border-radius:15px; \n    box-shadow:0 10px 25px rgba(0,0,0,.3); \n} \n.login-box h2{ \n  \ntext-align:center; \n  \ncolor:#198754; \n  \nmargin-bottom:25px; \n  \n} \n  \n.form-control{ \n  \nmargin-bottom:18px; \n  \nheight:48px; \n  \n} \n  \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 57,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n50 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n.btn-success{ \nwidth:100%; \nheight:48px; \nfont-size:18px; \n} \n  \na{ \n text-decoration:none; \n} \n</style>  \n</head> \n  \n<body> \n  \n<div class=\"login-box\"> \n  \n<h2 class=\"text-center text-success\"> \n    <i class=\"fa-solid fa-building\"></i> NGO Login \n</h2> \n  \n<form method=\"POST\"> \n  \n<div class=\"mb-3\"> \n<input type=\"email\" class=\"form-control\" name=\"email\" placeholder=\"Enter Email\" required> \n</div> \n  \n<div class=\"mb-3\"> \n<input type=\"password\" class=\"form-control\" name=\"password\" placeholder=\"Enter Password\" \nrequired> \n</div> \n  \n<button type=\"submit\" name=\"login\" class=\"btn btn-success w-100 mb-3\"> \n    <i class=\"fa-solid fa-right-to-bracket\"></i> Login \n</button> \n  \n<div style=\"text-align:center; margin-top:15px;\"> \n   <a href=\"forgot_password.php\">Forgot Password?</a> \n</div> \n  \n<div style=\"text-align:center; margin-top:10px;\"> \n    Don't have an account? \n    <a href=\"ngo_register.php\">Register</a> \n</div> \n  \n<div style=\"margin-top:25px;\"> \n    <a href=\"index.php\" class=\"btn btn-secondary w-100\"> \n        <i class=\"fa-solid fa-arrow-left\"></i> Back \n    </a> \n</div> \n</form> \n  \n</div> \n</body> \n</html> \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 58,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n51 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nFigure 10: Admin Dashboard \n \n \nCode Explanation: \n<?php \nsession_start(); \ninclude(\"../config/db.php\"); \n  \nif(!isset($_SESSION['admin_id'])) \n{ \n    header(\"Location: ../admin_login.php\"); \n    exit(); \n} \n  \n$total_users = mysqli_fetch_assoc( \n    mysqli_query($conn,\"SELECT COUNT(*) AS total FROM users\") \n)['total']; \n  \n$total_donations = mysqli_fetch_assoc( \n    mysqli_query($conn,\"SELECT COUNT(*) AS total FROM donations\") \n)['total']; \n  \n$accepted_donations = mysqli_fetch_assoc( \n    mysqli_query($conn,\"SELECT COUNT(*) AS total FROM donations WHERE status='Accepted'\") \n)['total']; \n  \n$recent = mysqli_query($conn, \n    \"SELECT * FROM donations ORDER BY id ASC LIMIT 5\" \n); \n?> \n",
+    "image_count": 1,
+    "images": [
+      2388
+    ]
+  },
+  {
+    "page": 59,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n52 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n \nigure 11: Manage Donors \n \n \n \n \n \nFigure 12: Manage Donations \n \n \n \n \n \n",
+    "image_count": 2,
+    "images": [
+      2424,
+      2425
+    ]
+  },
+  {
+    "page": 60,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n53 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n \nFigure 13: Manage NGOs \n \n",
+    "image_count": 1,
+    "images": [
+      2446
+    ]
+  },
+  {
+    "page": 61,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n54 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nFigure 14: Donor Dashboard \n \n \nCode Explanation: \n<?php \nsession_start(); \ninclude(\"../config/db.php\"); \n  \nif(!isset($_SESSION['id'])) \n{ \n    header(\"Location: ../login.php\"); \n    exit(); \n} \n  \n$total = mysqli_fetch_assoc( \n    mysqli_query($conn,\"SELECT COUNT(*) AS total FROM donations\") \n)['total']; \n  \n$pending = mysqli_fetch_assoc( \n    mysqli_query($conn,\"SELECT COUNT(*) AS total FROM donations WHERE status='Pending'\") \n)['total']; \n  \n$accepted = mysqli_fetch_assoc( \n    mysqli_query($conn,\"SELECT COUNT(*) AS total FROM donations WHERE status='Accepted'\") \n)['total']; \n  \n$recent = mysqli_query($conn, \n    \"SELECT * FROM donations ORDER BY id ASC LIMIT 5\" \n); \n?> \n",
+    "image_count": 1,
+    "images": [
+      2454
+    ]
+  },
+  {
+    "page": 62,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n55 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nFigure 15: Add Donation \n \nFigure 16: My Donations \n",
+    "image_count": 2,
+    "images": [
+      2490,
+      2491
+    ]
+  },
+  {
+    "page": 63,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n56 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nFigure 17: My Profile \n \n \n \n \n \n \nFigure 18: Donation History \n \n \n",
+    "image_count": 2,
+    "images": [
+      2502,
+      2503
+    ]
+  },
+  {
+    "page": 64,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n57 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n \nFigure 19: Certificate \n \n \nCode Explanation: \n<?php \nsession_start(); \ninclude(\"config/db.php\"); \n  \nif (!isset($_GET['id'])) { \n    die(\"Invalid Request\"); \n} \n  \n$id = $_GET['id']; \n  \n$query = mysqli_query($conn,\" \nSELECT donations.*, users.name AS donor_name \nFROM donations \nJOIN users ON donations.donor_id = users.id \nWHERE donations.id='$id' \n\"); \n  \n$row = mysqli_fetch_assoc($query); \n  \nif (!$row) { \n    die(\"Donation Not Found\"); \n} \n  \nif ($row['status'] != \"Accepted\") { \n",
+    "image_count": 1,
+    "images": [
+      2522
+    ]
+  },
+  {
+    "page": 65,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n58 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n    die(\"Certificate is available only for Accepted Donations.\"); \n} \n?> \n  \n \n<!DOCTYPE html> \n<html> \n<head> \n  \n<meta charset=\"UTF-8\"> \n  \n<title>Certificate</title> \n  \n<link \nhref=\"https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Great+Vibes&display=swap\n\" rel=\"stylesheet\"> \n  \n<style> \n  \n/* PAGE */ \n  \n@page{ \n    size: A4 landscape; \n    margin: 0; \n} \n  \nbody{ \n    margin:0; \n    padding:5px; \n    background:#eef7ef; \n    font-family:Arial,sans-serif; \n} \n  \n/* MAIN CERTIFICATE */ \n.certificate{ \n    width:1100px; \n    min-height:600px; \n    margin:auto; \n    background:#fff; \n    border:10px solid #0d6b36; \n    outline:5px solid #d4af37; \n    padding:20px 40px; \n    box-sizing:border-box; \n    position:relative; \n    box-shadow:0 0 20px rgba(0,0,0,.25); \n    overflow:hidden; \n} \n  \n/* INNER BORDER */ \n  \n.certificate:before{ \n    content:\"\"; \n    position:absolute; \n  \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 66,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n59 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n    top:15px; \n    left:15px; \n    right:15px; \n    bottom:15px; \n  \n    border:2px dashed #7fbf7f; \n  \n     \npointer-events:none; \n} \n  \n/* TOP SECTION */ \n.top{ \n    display:flex; \n    justify-content:space-between; \n    align-items:center; \n    position:relative; \n    z-index:2; \n    margin-bottom:8px; \n} \n  \n.logo{ \n    width:75px; \n    height:75px; \n    object-fit:contain; \n} \n  \n.side-icon{ \n    font-size:55px; \n    width:90px; \n    text-align:center; \n} \n  \n/* TITLE */ \n.title{ \n    text-align:center; \n    flex:1; \n} \n  \n.title h1{ \n    margin:0; \n    font-size:30px; \n    font-family:'Cinzel',serif; \n    color:#0d6b36; \n    line-height:1.2; \n    font-weight:bold; \n} \n  \n.title h2{ \n    margin:10px auto 0; \n    background:#0d6b36; \n    color:#fff; \n    display:inline-block; \n    padding:10px 35px; \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 67,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n60 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n    border-radius:8px; \n    font-size:20px; \n    letter-spacing:2px; \n    line-height:1.2; \n} \n  \n/* PRESENT TEXT */ \n.present{ \n    margin-top:8px; \n    text-align:center; \n     \n \nfont-size:16px; \n    position:relative; \n    z-index:2; \n} \n  \n/* DONOR NAME */ \n.name{ \n    font-family:'Great Vibes',cursive; \n    font-size:52px; \n    color:#0d6b36; \n    text-align:center; \n    display:block; \n    width:100%; \n    margin:8px auto; \n    line-height:1; \n    font-weight:normal; \n    position:relative; \n    z-index:2; \n} \n  \n/* DESCRIPTION */ \n.text{ \n    font-size:15px; \n    line-height:21px; \n    text-align:center; \n    width:78%; \n    margin:0 auto; \n    position:relative; \n    z-index:2; \n} \n  \n/* DETAILS - LEFT AND RIGHT */ \n.details{ \n    display:flex; \n    justify-content:space-between; \n    align-items:center; \n    margin-top:12px; \n    padding:0 90px; \n    font-size:15px; \n    font-weight:bold; \n    text-align:center; \n    position:relative; \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 68,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n61 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n    z-index:2; \n} \n  \n.detail-box{ \n    width:200px; \n} \n  \n.badge{ \n    width:160px; \n    height:60px; \n    margin:10px auto 8px; \n    border-radius:8px; \n    background:#0d6b36; \n    border:5px solid #d4af37; \n    \n color:#fff; \n    display:flex; \n    justify-content:center; \n    align-items:center; \n    font-size:18px; \n    font-weight:bold; \n    text-align:center; \n    line-height:24px; \n    position:relative; \n    z-index:2; \n} \n  \n/* SIGNATURE SECTION */ \n.signature{ \n    display:flex; \n    justify-content:space-between; \n    align-items:flex-end; \n    margin-top:10px; \n    padding:0 70px; \n    position:relative; \n    z-index:2; \n} \n  \n.sign{ \n    width:240px; \n    font-size:15px; \n    text-align:center; \n} \n  \n.line{ \n    border-top:2px solid #000; \n    margin-bottom:7px; \n} \n  \n/* FOOTER */ \n  \n.footer{ \n    margin:12px auto 0; \n    width:82%; \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 69,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n62 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n    background:#0d6b36; \n    color:#fff; \n    padding:8px 15px; \n    text-align:center; \n    font-size:15px; \n    border-radius:30px; \n    position:relative; \n    z-index:2; \n} \n  \n.food-details{ \n    position:absolute; \n    left:90px; \n    top:470px; \n    width:250px; \n    font-size:18px; \n    font-weight:bold; \n     \nline-height:28px; \n    z-index:2; \n} \n  \n/* BUTTON */ \n.btn{ \n    display:block; \n    margin:2px auto 0; \n    background:#198754; \n    color:#fff; \n    padding:7px 20px; \n    border:none; \n    font-size:14px; \n    border-radius:30px; \n    cursor:pointer; \n} \n  \n.back-dashboard{ \n    text-align:center; \n    margin-top:12px; \n} \n  \n.back-dashboard a{ \n    display:inline-block; \n    background:#182033; \n    color:white; \n    text-decoration:none; \n    padding:9px 45px; \n    border-radius:6px; \n    font-size:15px; \n} \n  \n/* PRINT */ \n@media print{ \nbody{ \n     background:#fff; \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 70,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n63 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n     padding:0; \n} \n  \n.certificate{ \n     width:100%; \n     min-height:0; \n     height:auto; \n     margin:0; \n     box-shadow:none; \n     border:10px solid #0d6b36; \n     outline:5px solid #d4af37; \n } \n  \n.btn{ \n     display:none; \n } \n  \n.back-dashboard{ \n     display:none; \n} \n  \n.footer{ \n    background:#0d6b36 !important; \n    color:#fff !important; \n    -webkit-print-color-adjust:exact !important; \n     print-color-adjust:exact !important; \n } \n} \n</style> \n</head> \n  \n<body> \n  \n<div class=\"certificate\"> \n    <!-- TOP --> \n    <div class=\"top\"> \n        <div class=\"side-icon\"> \n              \n        </div> \n  \n        <div class=\"title\"> \n            <h1> \n                FOOD DONATION<br> \n                MANAGEMENT SYSTEM \n            </h1> \n  \n            <h2> \n                CERTIFICATE<br> \n                OF APPRECIATION \n            </h2> \n        </div> \n  \n        <div class=\"side-icon\"> \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 71,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n64 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n              \n        </div> \n  \n    </div> \n    <!-- PRESENTED TO --> \n    <div class=\"present\"> \n        This Certificate is Proudly Donated To \n    </div> \n  \n    <!-- DONOR NAME --> \n    <div class=\"name\"> \n        <?php echo htmlspecialchars($row['donor_name']); ?> \n    </div> \n  \n    <!-- DESCRIPTION --> \n    <div class=\"text\"> \n        In recognition of your generous food donation and your valuable contribution \n        towards reducing food waste and helping needy people through the \n        Food Donation Management System. \n        <br><br> \n  \n        Your kindness and support make a meaningful impact in our mission \n        \n to serve the community. \n    </div> \n  \n    <!-- CERTIFICATE ID + DATE --> \n    <div class=\"details\"> \n        <div class=\"detail-box\"> \n            📄<br> \n            Certificate ID<br> \n            <b> \n               <?php echo $row['id']; ?> \n            </b> \n        </div> \n  \n        <div class=\"detail-box\"> \n            📅<br> \n            Donation Date<br> \n            <b> \n                <?php echo date(\"d-m-Y\"); ?> \n            </b> \n        </div> \n    </div> \n  \n    <!-- BADGE --> \n    <div class=\"badge\"> \n        CERTIFIED<br> \n        DONOR \n    </div> \n  \n    <!-- SIGNATURES --> \n<div class=\"signature\"> \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 72,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n65 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \n    <div class=\"sign\" style=\"margin-left:auto;\"> \n        <div class=\"line\"></div> \n        <b>Authorized By</b> \n    </div> \n</div> \n  \n<div class=\"food-details\"> \n  \n    <div > \n        🍱 <b>Food Name:</b> \n        <?php echo htmlspecialchars($row['food_name']); ?> \n    </div> \n  \n    <div> \n        📦 <b>Quantity:</b> \n        <?php echo htmlspecialchars($row['quantity']); ?> \n    </div> \n  \n</div> \n  \n    <!-- FOOTER --> \n    <div class=\"footer\"> \n        Thank you for helping reduce food waste and support people in need. \n    </div> \n  \n     \n<button class=\"btn\" onclick=\"window.print()\"> \n        Download / Save as PDF \n    </button> \n  \n   </div>  <!-- certificate yahan close --> \n  \n<div class=\"back-dashboard\"> \n    <a href=\"donor/dashboard.php\"> \n        ← Back to Dashboard \n    </a> \n</div> \n  \n</div> \n</body> \n</html> \n \n \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 73,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n66 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nFigure 20: NGO Dashboard \n \nCode Explanation: \n<?php \nsession_start(); \ninclude(\"../config/db.php\"); \n  \nif(!isset($_SESSION['ngo_id']) || !isset($_SESSION['ngo_name'])) \n{ \n    header(\"Location: ../ngo_login.php\"); \n    exit(); \n} \n  \n$available = mysqli_fetch_assoc( \n    mysqli_query($conn,\"SELECT COUNT(*) AS total FROM donations WHERE status='Pending'\") \n)['total']; \n  \n$accepted = mysqli_fetch_assoc( \n    mysqli_query($conn,\"SELECT COUNT(*) AS total FROM donations WHERE status='Accepted'\") \n)['total']; \n  \n$people_helped = $accepted; \n  \n$pending = mysqli_query($conn, \n    \"SELECT * FROM donations WHERE status='Pending'\" \n); \n?> \n \n \n",
+    "image_count": 1,
+    "images": [
+      2985
+    ]
+  },
+  {
+    "page": 74,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n67 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nFigure 21: Available Donations \n \n \n \n \n \nFigure 22: Accepted Donations \n \n \n",
+    "image_count": 2,
+    "images": [
+      3019,
+      3020
+    ]
+  },
+  {
+    "page": 75,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n68 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nFigure 23: NGO Profile \n \n \n",
+    "image_count": 1,
+    "images": [
+      3037
+    ]
+  },
+  {
+    "page": 76,
+    "text": "BCA SEM-5                                                                         FOOD DONATION AND MANAGEMENT SYSTEM \n \n69 \n \n243180601050/243180601027                 MAKWANA DHRUVI/GAJARE SUJAL \n \nLogout Code Explanation: \n<?php \n  \nsession_start(); \n  \n$_SESSION = array(); \n  \nsession_destroy(); \n  \nheader(\"Location:index.php\"); \nexit(); \n  \n?> \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 77,
+    "text": "BCA SEM-5                                                                          FOOD DONATION AND MANAGEMENT SYSTEM \n70 \n243180601050/243180601027             MAKWANA DHRUVI/GAJARE SUJAL \n \nChapter 6 \nTest and Report \n6.1 TESTING APPROACH \n \nTesting is an important phase in the development of the Food Donation Management System. \nIt ensures that the system works correctly and performs all required operations such as \nmanaging users, donations, and food requests. Testing helps identify errors and ensures that all \nmodules work properly before deployment. \n1. Unit Testing \nUnit testing is performed to test individual modules of the system independently. Each module \nsuch as Admin Login, Donor Login, NGO Login, Donation Management, User Management, \nand Food Request Management is tested separately to verify that it performs its intended \nfunction correctly. \n2. Integration Testing \nIntegration testing is conducted to verify that different modules of the system work properly \nwhen combined together. For example, when a Donor adds a food donation, the donation \ninformation should be stored in the database and should be available to the NGO for viewing \nand accepting the donation. The Admin can also manage and monitor these activities. \n3. System Testing \nSystem testing is performed on the complete Food Donation Management System to ensure \nthat all modules function together as expected. This includes verifying Admin, Donor and NGO \nlogin, donation management, food request/acceptance, user management, and database \noperations. \n4. User Interface Testing \nUser Interface testing ensures that the system interface is user-friendly and easy to navigate. It \nchecks whether Admin, Donor and NGO can easily access their respective dashboard and \nperform operations such as adding donations, managing users, viewing donations, and \naccepting food donations without difficulty. \n5. Database Testing \nDatabase testing verifies that the data stored in the MySQL database is accurate and consistent. \nIt ensures that user information, donor details, NGO details, donation records, and food \nacceptance records are properly stored, updated, retrieved, and deleted from the database. \n6. Acceptance Testing \nAcceptance testing is performed to ensure that the Food Donation Management System meets \nthe project requirements and user expectations. The system is tested from the perspective of \nAdmin, Donor and NGO to confirm that each role can perform all the required tasks efficiently. \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 78,
+    "text": "BCA SEM-5                                                                          FOOD DONATION AND MANAGEMENT SYSTEM \n71 \n243180601050/243180601027             MAKWANA DHRUVI/GAJARE SUJAL \n \n6.2 Test Report \n \n \n \n \n \n \n \n \n \n \n \n",
+    "image_count": 1,
+    "images": [
+      3092
+    ]
+  },
+  {
+    "page": 79,
+    "text": "BCA SEM-5                                                                            FOOD DONATION AND MANAGEMENT SYSTEM \n72 \n24318061050/243180601027                     MAKWANA DHRUVI/GAJARE SUJAL \nChapter 7 \nConclusion and Reference \n7.1 Conclusion \n➢ The Food Donation Management System is a web-based application developed to \nprovide an efficient and organized platform for managing food donations. The main \npurpose of this system is to connect Donors and NGOs and make the process of \ndonating and receiving food easier, faster, and more systematic. \n \n➢ The system provides separate modules for Admin, Donor, and NGO users. The Admin \ncan manage users, donors, NGOs, donations, and monitor the overall activities of the \nsystem. The Donor can add food donation details, view their donations, and manage \ntheir donation records. The NGO can view available food donations, accept suitable \ndonations, and manage the accepted donation records. \n \n \n➢ The system uses PHP for backend processing and MySQL for storing and managing \nimportant information such as user details, donor records, NGO records, and donation \ndetails. The system also provides a user-friendly interface that allows users to easily \naccess and perform their respective activities. \n \n➢ Overall, the project helps to reduce food wastage and improve the distribution of \nsurplus food by providing a centralized platform for food donation management. It \nreduces manual work, improves communication between donors and NGOs, and \nmaintains donation records in an organized manner. The system can also be enhanced \nin the future by adding features such as notifications, location-based NGO matching, \nonline tracking, email/SMS alerts, and mobile application support. \n \n \n➢ Thus, the Food Donation Management System provides a simple, useful, and scalable \nsolution for managing food donations and supporting the efficient utilization of surplus \nfood. \n \n \n \n \n \n \n \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 80,
+    "text": "BCA SEM-5                                                                            FOOD DONATION AND MANAGEMENT SYSTEM \n73 \n24318061050/243180601027                     MAKWANA DHRUVI/GAJARE SUJAL \n7.2 Future Scope \n➢ The Food Donation Management System can be further improved by adding new \nfeatures and technologies to make the system more efficient, secure, and convenient for \nusers. Some possible future enhancements are: \n1. Mobile Application \nA mobile application can be developed so that Donors and NGOs can access the system \neasily through smartphones. \n2. Location-Based Matching \nGPS and location-based services can be added to connect Donors with nearby NGOs \nand reduce the time required for food collection. \n3. Real-Time Notifications \nEmail, SMS, or in-app notifications can be implemented to inform NGOs when a new \ndonation is added and notify Donors when their donation is accepted. \n4. Food Donation Tracking \nA tracking feature can be added to show the status of a donation, such as Available, \nAccepted, Collected, and Completed. \n5. Food Expiry Management \nThe system can provide alerts for food that is close to its expiry time so that suitable \nfood can be collected and distributed quickly. \n6. Improved Security \nAdditional security features such as stronger authentication, password encryption, OTP \nverification, and role-based access control can be implemented. \n7. Cloud-Based System \nThe system can be hosted on cloud infrastructure to improve accessibility, scalability, \nbackup, and data availability. \n8. AI-Based Features \nIn the future, AI can be used to help match donations with suitable NGOs based on \nfactors such as location, food type, quantity, and urgency. \n \n➢ Overall, these enhancements can make the system more efficient, accessible, secure, \nand scalable, while improving coordination between Donors, NGOs, and \nAdministrators \n \n \n",
+    "image_count": 0,
+    "images": []
+  },
+  {
+    "page": 81,
+    "text": "BCA SEM-5                                                                            FOOD DONATION AND MANAGEMENT SYSTEM \n74 \n24318061050/243180601027                     MAKWANA DHRUVI/GAJARE SUJAL \n7.3 References \n \n➢ PHP Official Documentation \nhttps://www.php.net/docs.php \n➢ 2. MySQL Official Documentation \nhttps://dev.mysql.com/doc/ \n➢ 3. W3Schools – HTML Tutorial  \nhttps://www.w3schools.com/html/ \n➢ 4. W3Schools – CSS Tutorial \nhttps://www.w3schools.com/css/ \n➢ 5. Font Awesome Documentation \nhttps://docs.fontawesome.com/ \n➢ 6. Wikipedia \nhttps://www.wikipedia.org/ \n➢ 7. YouTube \nhttps://www.youtube.com/ \n  \n",
+    "image_count": 0,
+    "images": []
+  }
+]

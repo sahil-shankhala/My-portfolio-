@@ -1,0 +1,28 @@
+changes in project 
+1 search system: 
+                 search bar me search karne ke bad jab me pleayer per click karu to player ki detail show honi chahiye or agar coch h to coach ki organization h to organization ki detail show honi chahiye.
+
+2 attendance system: 
+                      player ki attandance round figure me hi honi chahiye ex: 1 din me 5 match h to player jitni match khalega utni hi  attandance honi chahiye jese rahul ek player h or uski 5 match schedule h or vo 3 match khelta h to uski attandance 3 hi hogi or coach attandance lega ki kisne kitne match kheli.
+
+3 ritghts : 
+           Administrator:
+			 admin ke pass new onganization ko add karne ka remove karne ke rights hone chahiye or isme equiment select me drop down me options add kane h jitne bhi game hote h unke basis per or admin ke bhi pass vo hi option hone chahiye ki vo bata sake ki uske pass kon kon se equiment h or kon kon se nahi h.
+
+   	    Organaization:
+ 			   organization apna coach select kar sake or coach ki hestory josi thi vo bhi check kar sake jese last coach ne last kitni team lead ki ye kitni winner rahi h or kya reveiws h.
+    	   
+	   Coach: 
+		 coach ke pass player ko select, reject, attandance vo bhi different point of veiw se jese training attandance, match attandence, or match ke type on a same sheet me jese drill match, practice match or player ki test report bhi coach hi ready karga or win or loss match ka update bhi portal per coach hi karega or sign out hone ke bad web site me username or password mangna chahiye or abhi sabka username temp or password temp123 hi hoga ek example coach, organization, admin sabka or home page me sare update dasboard show hoga or sign in or up ka option me. ground booking ka option coach ke pass se hata hi do ground sirf organization ho book karegi. coah sirf booked ground ki details hi dekhega or uss detail me ground booking date, match timing etc. 
+       jo bhi sign in kare usse uske right ke alava or kuchh bhi alag show nahi hona chahiye jese abhi add new candidate ka jo option h vo admin ki dikhna chahiye organaizer ko ya team owner ko coach ko or player ko add karne ka option, or coach ko new player ko add, old ko remove, test report etc ka hi access hoga or jo access jiskle liye jaruri h uss hisab se ritghs dena h 
+
+4 mobile app 
+  	    mobile app ka qr sirf one time click karne per aana chahiye or usse hatane ka bhi option hona chahiye. 
+
+5. inquire :
+             coach ki inqury org ke pass or player ki org or coach dono ke pass or  org ki admin ke pass or kon kon se equiment chahiye vo coach batayega org request admin ko dega ya fir book karega agar admin ke pass nahi ye to deny karne ka or approve ka option hona chahiye admin ke pass stock manage ka bhi system hona chahiye admin ke pass 
+ har ek me ek semple system bhi add karo jese tounaments, team, attandance etc
+
+
+
+

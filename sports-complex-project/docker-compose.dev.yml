@@ -1,0 +1,63 @@
+# ==============================================================================
+# Sports Complex Management System - Live Development Docker Compose
+# ==============================================================================
+# Run with: docker compose -f docker-compose.dev.yml up --build
+# Features: Hot Module Reloading for React Vite + Live code reloads for Django
+# ==============================================================================
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: sports_complex_backend_dev
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONUNBUFFERED=1
+      - DEBUG=1
+      - ALLOWED_HOSTS=*
+      - SERVER_MODE=dev
+    volumes:
+      - ./backend:/app
+    networks:
+      - sports_dev_net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      target: dev
+    container_name: sports_complex_frontend_dev
+    ports:
+      - "5173:5173"
+    environment:
+      - NODE_ENV=development
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      - backend
+    networks:
+      - sports_dev_net
+
+  db_viewer:
+    build:
+      context: .
+      dockerfile: Dockerfile.sqlviewer
+    container_name: sports_complex_sql_viewer_dev
+    ports:
+      - "8080:8080"
+    environment:
+      - SQL_VIEWER_PORT=8080
+      - SQL_DB_PATH=/app/backend/db.sqlite3
+    volumes:
+      - ./backend/db.sqlite3:/app/backend/db.sqlite3
+    depends_on:
+      - backend
+    networks:
+      - sports_dev_net
+
+networks:
+  sports_dev_net:
+    driver: bridge
